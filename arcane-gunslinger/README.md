@@ -2,10 +2,14 @@
 
 Práctica de Informática Gráfica. Enfréntate al guardián de una ruina con un revólver y un grimorio. Una grieta separa al jugador del jefe.
 
+![El guardián al otro lado de la grieta, con el grimorio y el revólver en primer plano](capturas/galeria.png)
+
 ## Ejecutar
 
-- **Escritorio:** desde la raíz del repositorio, abre `arcane-gunslinger/index.html` con doble clic. Three.js está incluida en `vendor/three.js` y la práctica se ejecuta sin servidor, instalación ni compilación.
-- **CodeSandbox:** abre el [proyecto estático](https://codesandbox.io/p/sandbox/trrfn4) y pulsa «Jugar» en la vista previa.
+El juego está escrito en JavaScript vanilla. El navegador carga el HTML, el CSS y los scripts directamente. Three.js está incluida en `vendor/three.js` para renderizar la escena 3D.
+
+- **Escritorio.** Abre `arcane-gunslinger/index.html` con doble clic. Funciona sin conexión, sin servidor, sin instalar paquetes y sin compilar.
+- **CodeSandbox.** Pulsa «Jugar» en la vista previa. Para crear una copia, usa un Browser Sandbox con la plantilla estática y coloca los archivos de `arcane-gunslinger/` con `index.html` en la raíz del sandbox. Este entorno funciona sin créditos de VM. [Abrir NEXUS en CodeSandbox](https://codesandbox.io/p/sandbox/trrfn4).
 - **VR:** abre la vista previa **HTTPS en una pestaña independiente** del navegador compatible y pulsa «Entrar en VR». Puedes usar un visor o la extensión [Immersive Web Emulator](https://github.com/meta-quest/immersive-web-emulator/). Activa la emulación en la pestaña, recarga si abriste la página antes de activarla y vuelve a pulsar «Entrar en VR».
 
 ## Controles
