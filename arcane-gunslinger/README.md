@@ -4,7 +4,7 @@ Práctica de Informática Gráfica. Enfréntate al guardián de una ruina con un
 
 ## Ejecutar
 
-- **Escritorio:** abre `index.html` con doble clic. Three.js está incluida en `vendor/three.js` y la práctica se ejecuta sin servidor, instalación ni compilación.
+- **Escritorio:** desde la raíz del repositorio, abre `arcane-gunslinger/index.html` con doble clic. Three.js está incluida en `vendor/three.js` y la práctica se ejecuta sin servidor, instalación ni compilación.
 - **CodeSandbox:** abre el [proyecto estático](https://codesandbox.io/p/sandbox/trrfn4) y pulsa «Jugar» en la vista previa.
 - **VR:** abre la vista previa **HTTPS en una pestaña independiente** del navegador compatible y pulsa «Entrar en VR». Puedes usar un visor o la extensión [Immersive Web Emulator](https://github.com/meta-quest/immersive-web-emulator/). Activa la emulación en la pestaña, recarga si abriste la página antes de activarla y vuelve a pulsar «Entrar en VR».
 
